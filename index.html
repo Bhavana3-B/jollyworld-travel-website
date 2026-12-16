@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JollyWorld | Explore The World</title>
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">JollyWorld</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#packages" class="nav-btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Home / Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">DISCOVER THE WORLD</p>
+
+            <h1>Explore The World, 
+                One Journey At A Time
+            </h1>
+            <p class="tagline">The World Is Happier When You Explore.</p>
+
+            <p>
+                Discover beautiful destinations,
+                create unforgettable memories and
+                experience adventures around the world.
+            </p>
+
+            <a href="#destinations" class="main-btn">
+                Explore Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <h2>Popular Destinations</h2>
+        <p>Explore some of the world's most beautiful places.</p>
+
+        <div class="destination-container">
+            <div class="destination-card">
+                <h3>Paris, France</h3>
+            </div>
+
+            <div class="destination-card">
+                <h3>Bali, Indonesia</h3>
+            </div>
+
+            <div class="destination-card">
+                <h3>Maldives</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+    <h2>Explore Our Travel Packages</h2>
+    <p class="section-subtitle">
+        Discover beautiful places with unforgettable experiences.
+    </p>
+
+    <div class="package-container">
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Ooty">
+            <div class="package-info">
+                <h3>Ooty Nature Escape</h3>
+                <p class="price">₹5,999 / person</p>
+                <p>3 Days / 2 Nights</p>
+                <p>★ 4.7/5 (Demo rating)</p>
+                <ul>
+                    <li>Hotel accommodation</li>
+                    <li>Breakfast and dinner</li>
+                    <li>Local sightseeing</li>
+                    <li>Nature walks</li>
+                </ul>
+                <button class="book-package" data-package="Ooty Nature Escape">Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Munnar">
+            <div class="package-info">
+                <h3>Munnar Adventure</h3>
+                <p class="price">₹6,999 / person</p>
+                <p>3 Days / 2 Nights</p>
+                <p>★ 4.8/5 (Demo rating)</p>
+                <ul>
+                    <li>Resort accommodation</li>
+                    <li>Meals included</li>
+                    <li>Tea garden sightseeing</li>
+                    <li>Guided trekking</li>
+                </ul>
+                <button class="book-package" data-package="Munnar Adventure">Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Manali">
+            <div class="package-info">
+                <h3>Manali Mountain Adventure</h3>
+                <p class="price">₹14,999 / person</p>
+                <p>5 Days / 4 Nights</p>
+                <p>★ 4.9/5 (Demo rating)</p>
+                <ul>
+                    <li>Hotel accommodation</li>
+                    <li>Meals included</li>
+                    <li>Mountain sightseeing</li>
+                    <li>Guided hikes and adventures</li>
+                </ul>
+                <button class="book-package" data-package="Manali Mountain Adventure">Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800" alt="Bali">
+            <div class="package-info">
+                <h3>Bali Tropical Holiday</h3>
+                <p class="price">₹39,999 / person</p>
+                <p>5 Days / 4 Nights</p>
+                <p>★ 4.8/5 (Demo rating)</p>
+                <ul>
+                    <li>Hotel accommodation</li>
+                    <li>Daily breakfast</li>
+                    <li>Beach sightseeing</li>
+                    <li>Water activities</li>
+                </ul>
+                <button class="book-package" data-package="Bali Tropical Holiday">Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldives">
+            <div class="package-info">
+                <h3>Maldives Dream Escape</h3>
+                <p class="price">₹54,999 / person</p>
+                <p>4 Days / 3 Nights</p>
+                <p>★ 4.9/5 (Demo rating)</p>
+                <ul>
+                    <li>Beach resort stay</li>
+                    <li>Meals included</li>
+                    <li>Snorkelling experience</li>
+                    <li>Sunset cruise</li>
+                </ul>
+                <button class="book-package" data-package="Maldives Dream Escape">Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+            <div class="package-info">
+                <h3>Paris City Explorer</h3>
+                <p class="price">₹89,999 / person</p>
+                <p>5 Days / 4 Nights</p>
+                <p>★ 4.8/5 (Demo rating)</p>
+                <ul>
+                    <li>Hotel accommodation</li>
+                    <li>Daily breakfast</li>
+                    <li>City tour</li>
+                    <li>Eiffel Tower sightseeing</li>
+                </ul>
+                <button class="book-package" data-package="Paris City Explorer">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div id="booking-modal" class="booking-modal">
+    <div class="booking-box">
+        <button type="button" id="close-booking" class="close-booking">×</button>
+        <h2>Book Your JollyWorld Trip!</h2>
+        <p id="selected-package">Selected package</p>
+
+        <form id="booking-form">
+            <input type="text" id="customer-name"
+                placeholder="Your full name" required>
+
+            <input type="email" id="customer-email"
+                placeholder="Your email address" required>
+
+            <input type="number" id="travellers"
+                placeholder="Number of travellers" min="1" max="20" required>
+
+            <label for="travel-date">Preferred travel date</label>
+            <input type="date" id="travel-date" required>
+
+            <p id="booking-total"></p>
+
+            <button type="submit">Confirm Booking Request</button>
+        </form>
+
+        <p id="booking-message"></p>
+    </div>
+</div>
+
+    <!-- About JollyWorld -->
+<section id="about" class="about-section">
+    <div class="about-content">
+        <p class="about-label">DISCOVER THE WORLD WITH US</p>
+        <h2>About JollyWorld</h2>
+
+        <h3>The World Is Happier When You Explore.</h3>
+
+        <p>
+            Welcome to JollyWorld, where every journey becomes a
+            beautiful memory. We believe travelling is more than
+            visiting places; it is about discovering new cultures,
+            meeting wonderful people and experiencing the beauty
+            of our world.
+        </p>
+
+        <p>
+            From peaceful hill stations and exciting mountain
+            adventures to relaxing beaches and international
+            destinations, JollyWorld brings you travel experiences
+            for every kind of explorer.
+        </p>
+
+        <p>
+            Our goal is to make travel planning simple, enjoyable
+            and memorable. Explore exciting packages, discover
+            beautiful destinations and find the journey that
+            matches your dreams and budget.
+        </p>
+
+        <p>
+            Whether you are travelling with family, friends or
+            exploring on your own, let JollyWorld make every
+            adventure special.
+        </p>
+
+        <a href="#packages" class="about-btn">Explore Our Packages</a>
+    </div>
+</section>
+
+    <!-- Contact JollyWorld -->
+<section id="contact" class="contact-section">
+    <div class="contact-heading">
+        <p>LET'S PLAN YOUR NEXT ADVENTURE</p>
+        <h2>Contact JollyWorld</h2>
+        <h3>Your dream destination is just one message away!</h3>
+        <p>
+            Have questions about our travel packages or need help
+            planning your holiday? Get in touch with us.
+            We would love to help you discover your next adventure.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-details">
+            <h3>Get In Touch</h3>
+
+            <div class="contact-item">
+                <span>✉</span>
+                <div>
+                    <h4>Email Us</h4>
+                    <p>hellotrip@jollyworld.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>☎</span>
+                <div>
+                    <h4>Call Us</h4>
+                    <p>044 2403 2403</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h4>Our Location</h4>
+                    <p>Chennai, Tamil Nadu, India</p>
+                </div>
+            </div>
+
+            <p class="contact-note">
+                Travel more. Worry less. Explore with JollyWorld!
+            </p>
+        </div>
+
+        <div class="contact-form-box">
+            <h3>Send Us an Enquiry</h3>
+
+            <form id="contact-form">
+                <input type="text" id="contact-name"
+                    placeholder="Your Name" required>
+
+                <input type="email" id="contact-email"
+                    placeholder="Your email" required>
+
+                <input type="text" id="contact-subject"
+                    placeholder="Subject" required>
+
+                <textarea id="contact-message"
+                    placeholder="Tell us about your travel plans..."
+                    rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="contact-response"></p>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 JollyWorld All Rights Reserved.</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

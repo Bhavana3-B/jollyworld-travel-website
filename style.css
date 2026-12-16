@@ -1,0 +1,725 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #172b4d;
+}
+
+/* Navigation Bar */
+header {
+    background: #ffffff;
+    padding: 18px 7%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #102b50;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #172b4d;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e69b42;
+}
+
+.nav-btn, .main-btn {
+    background: #102b50;
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover, .main-btn:hover {
+    background: #e69b42;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(rgba(10, 30, 55, 0.55),
+        rgba(10, 30, 55, 0.55)),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470")
+        center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: fadeIn 1.5s ease;
+}
+
+.subtitle {
+    color: #ffc36a;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Section Common Styling */
+.destinations, .packages, .about, .contact {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.destinations h2, .packages h2,
+.about h2, .contact h2 {
+    font-size: 34px;
+    color: #102b50;
+    margin-bottom: 15px;
+}
+
+.destinations > p, .packages > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+/* Destination Cards */
+.destination-container, .package-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    height: 320px;
+    border-radius: 15px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 25px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.destination-card:nth-child(1) {
+    background-image: linear-gradient(transparent, #102b50),
+    url("https://images.unsplash.com/photo-1499856871958-5b9627545d1a");
+}
+
+.destination-card:nth-child(2) {
+    background-image: linear-gradient(transparent, #102b50),
+    url("https://images.unsplash.com/photo-1537996194471-e657df975ab4");
+}
+
+.destination-card:nth-child(3) {
+    background-image: linear-gradient(transparent, #102b50),
+    url("https://images.unsplash.com/photo-1514282401047-d79a71a590e8");
+}
+
+.destination-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Package Cards */
+.package-card {
+    background: #f3f6fa;
+    padding: 35px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    background: #e8eef7;
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.package-card h3 {
+    color: #102b50;
+    margin-bottom: 15px;
+}
+
+.package-card p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.package-card a, .contact a {
+    display: inline-block;
+    background: #102b50;
+    color: white;
+    text-decoration: none;
+    padding: 11px 23px;
+    border-radius: 25px;
+}
+
+.package-card a:hover, .contact a:hover {
+    background: #e69b42;
+}
+
+/* About Section */
+.about {
+    background: #f3f6fa;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Contact Section */
+.contact p {
+    margin: 20px 0;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: #102b50;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .destination-container, .package-container {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations, .packages, .about, .contact {
+        padding: 55px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .destinations h2, .packages h2,
+    .about h2, .contact h2 {
+        font-size: 27px;
+    }
+}
+.tagline {
+    font-size: 18px;
+    color: #81bdd3;
+    margin-top: 15px;
+    letter-spacing: 1px;
+    animation: fadeIn 2s ease-in-out;
+}
+/* JollyWorld Package Upgrade */
+
+.section-subtitle {
+    text-align: center;
+    margin: 10px 0 30px;
+    color: #666;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.package-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.package-info {
+    padding: 20px;
+}
+
+.package-info h3 {
+    color: #102b50;
+    margin-bottom: 10px;
+}
+
+.package-info ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.package-info li {
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #b68b35;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.book-package,
+#booking-form button {
+    background: #102b50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 15px;
+}
+
+.book-package:hover,
+#booking-form button:hover {
+    background: #b68b35;
+}
+
+.booking-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.booking-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.booking-box h2 {
+    color: #102b50;
+}
+
+.close-booking {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#booking-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#booking-total {
+    font-weight: bold;
+    color: #b68b35;
+    margin: 15px 0;
+}
+
+#booking-message {
+    margin-top: 15px;
+    color: #176b42;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .package-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .package-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* JollyWorld Premium Package Design */
+
+.packages {
+    padding: 65px 6%;
+    background: #f5f7fb;
+}
+
+.packages h2 {
+    text-align: center;
+    color: #102b50;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.package-container {
+    align-items: stretch;
+}
+
+.package-card {
+    border: 1px solid #e6eaf0;
+    display: flex;
+    flex-direction: column;
+}
+
+.package-card img {
+    height: 220px;
+}
+
+.package-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+}
+
+.package-info h3 {
+    font-size: 21px;
+    min-height: 48px;
+}
+
+.package-info .price {
+    display: inline-block;
+    background: #fff5dc;
+    color: #9a6b12;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.package-info > p:not(.price) {
+    color: #666;
+    margin: 5px 0;
+}
+
+.package-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0;
+}
+
+.package-info li {
+    color: #34445a;
+    padding: 7px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.package-info li::before {
+    content: "✓ ";
+    color: #b68b35;
+    font-weight: bold;
+}
+
+.package-info .book-package {
+    margin-top: auto;
+    font-weight: bold;
+    padding: 14px;
+    letter-spacing: 0.4px;
+}
+
+/* About section */
+
+.about-section {
+    padding: 75px 10%;
+    background: #102b50;
+    color: white;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.about-label {
+    color: #e3bd68;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.about-content h3 {
+    color: #e3bd68;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.about-content p:not(.about-label) {
+    line-height: 1.9;
+    margin-bottom: 16px;
+    color: #e2e8f0;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: #c59b48;
+    color: #102b50;
+    padding: 13px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about-btn:hover {
+    background: white;
+}
+
+/* Responsive package and about design */
+
+@media (max-width: 600px) {
+    .packages h2,
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+    .about-section {
+        padding: 50px 7%;
+    }
+}
+/* JollyWorld Contact Design */
+
+.contact-section {
+    padding: 70px 8%;
+    background: #f5f7fb;
+}
+
+.contact-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.contact-heading > p:first-child {
+    color: #b68b35;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.contact-heading h2 {
+    color: #102b50;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.contact-heading h3 {
+    color: #b68b35;
+    margin-bottom: 12px;
+}
+
+.contact-heading p {
+    color: #626d7b;
+    line-height: 1.8;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.contact-details,
+.contact-form-box {
+    padding: 30px;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.contact-details {
+    background: #102b50;
+    color: white;
+}
+
+.contact-details h3,
+.contact-form-box h3 {
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.contact-item span {
+    font-size: 25px;
+    color: #e3bd68;
+}
+
+.contact-item h4 {
+    color: #e3bd68;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    color: #edf2f8;
+}
+
+.contact-note {
+    color: #e3bd68;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+.contact-form-box h3 {
+    color: #102b50;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d8dee8;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #b68b35;
+}
+
+#contact-form button {
+    width: 100%;
+    background: #102b50;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background: #b68b35;
+}
+
+#contact-response {
+    margin-top: 15px;
+    color: #176b42;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading h2 {
+        font-size: 28px;
+    }
+}
